@@ -29,7 +29,8 @@ The two CSV files in `data/` (UTF-8) are the timeline items (`events.csv`) and t
 
 | 판 · Version | 날짜 · Date | 바뀐 것 · Changes |
 |---|---|---|
-| 1.0 (build 1) | — | 첫 공개 · First release |
+| 1.0.1 (build 1) | 2026-12-28 | 그림 20-1의 축 이름, 판사 교육 면의 요약, 용어 풀이, 면 이름과 검색용 설명을 다듬고, 인용 쪽수와 용어 링크를 보탬. 자료와 센 값은 그대로 · Revised the axis label of Figure 20-1, the summary of the judicial education page, explanations of terms, page names and page descriptions; added page numbers for quotations and links to terms. Data and counts unchanged |
+| 1.0 (build 1) | 2026-12-23 | 첫 공개 · First release |
 
 ## 라이선스 · License
 
